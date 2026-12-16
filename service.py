@@ -28,7 +28,7 @@ def respond(message):
     method = message.get("method")
     if method == "initialize":
         return {"protocolVersion": message.get("params", {}).get("protocolVersion", "2024-11-05"),
-                "capabilities": {"tools": {}}, "serverInfo": {"name": "codex-metrics", "version": "0.1.1"}}
+                "capabilities": {"tools": {}}, "serverInfo": {"name": "codex-metrics", "version": "0.1.2"}}
     if method == "notifications/initialized":
         try:
             launch()
@@ -69,7 +69,7 @@ def main():
                 reply = {"jsonrpc": "2.0", "id": message.get("id"),
                          "error": {"code": -32601 if isinstance(error, LookupError) else -32603, "message": str(error)}}
             if "id" in message:
-                print(json.dumps(reply, ensure_ascii=False), flush=True)
+                print(json.dumps(reply, ensure_ascii=True), flush=True)
         except (ValueError, TypeError):
             print(json.dumps({"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": "Parse error"}}), flush=True)
 

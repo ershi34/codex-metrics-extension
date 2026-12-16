@@ -1,6 +1,6 @@
 {
   "name": "codex-metrics",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "在 Codex 窗口显示生成速度和缓存命中率，可通过工具启动指标条。",
   "author": {"name": "ershi34"},
   "mcpServers": "./.mcp.json",
