@@ -33,6 +33,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if ! gh release view v0.1.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release create v0.1.0 CodexMetricsExtension-windows-x64.zip --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'Codex Metrics Extension v0.1.0' --notes-file RELEASE_NOTES.md
+          if ! gh release view v0.1.1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create v0.1.1 CodexMetricsExtension-windows-x64.zip --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'Codex Metrics Extension v0.1.1' --notes-file RELEASE_NOTES.md
           fi

@@ -1,1 +1,14 @@
-{"mcpServers": {"codex-metrics": {"command": "python", "args": ["-I", "-B", "-u", "${CODEX_PLUGIN_ROOT}/service.py"]}}}
+{
+  "mcpServers": {
+    "codex-metrics": {
+      "command": "python",
+      "args": [
+        "-I",
+        "-B",
+        "-u",
+        "-c",
+        "import os,runpy;runpy.run_path(os.path.join(os.environ[\"LOCALAPPDATA\"], 'CodexMetricsExtension', 'service.py'),run_name=\"__main__\")"
+      ]
+    }
+  }
+}

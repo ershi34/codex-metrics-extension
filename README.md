@@ -48,4 +48,3 @@ Codex 插件提供显示指标条和查看状态工具；实际文字由 Windows
 
 MIT。独立实现；开发时参考了 [CodexStatusbar](https://github.com/dongyue-19/codex-statusbar) 的公开接口调查，未复制其源码。
 
-直接添加 GitHub 插件市场：运行 codex plugin marketplace add ershi34/codex-metrics-extension，再运行 codex plugin add codex-metrics@ershi34-metrics。首次运行前仍需在克隆源码中运行 build.ps1，或使用带有 exe 的发布包安装。
